@@ -1,0 +1,17 @@
+App.tsx:98:.select("org_id, role, organizations(
+Dispatch.tsx:46:.select("id, load_number, status, truck_id, trailer_id, linehaul_cents, fuel_surcharge_cents, load_stops(
+Invoices.tsx:249:.select("id, number, status, customer_id, issued_on, due_on, total_cents, paid_cents, factored_with_id, sent_at, notes, customers!invoices_customer_id_fkey(
+Invoices.tsx:255:.select("amount_cents, short_pay_reason, payments_received(
+Invoices.tsx:57:.select("id, number, status, customer_id, issued_on, due_on, total_cents, paid_cents, factored_with_id, sent_at, notes, customers!invoices_customer_id_fkey(
+Invoices.tsx:59:.select("id, load_number, customer_ref, status, customer_id, linehaul_cents, fuel_surcharge_cents, required_docs, customers(
+LoadDetail.tsx:86:.select("id, quantity, unit_rate_cents, amount_cents, note, charge_types(
+LoadDetail.tsx:87:.select("id, role, driver_id, drivers(
+Loads.tsx:44:.select("id, load_number, status, billing_status, customer_ref, linehaul_cents, fuel_surcharge_cents, loaded_miles, customers(
+Queue.tsx:37:.select("id, kind, status, error, created_at, documents(
+Records.tsx:298:.select(`loads(
+Settlements.tsx:194:.select("id, name, applies_to, team_split, is_default, pay_rules(
+Settlements.tsx:387:.select("id, number, status, period_start, period_end, driver_id, member_id, gross_cents, reimbursement_cents, deduction_cents, net_cents, paid_at, approved_at, notes, internal_notes, supersedes_id, payment_met
+Settlements.tsx:388:.select("id, direction, description, load_id, deduction_kind, quantity, unit_rate_cents, amount_cents, calc_trace, disputed, dispute_note, recurring_item_id, loads(
+Settlements.tsx:70:.select("id, number, status, period_start, period_end, driver_id, member_id, gross_cents, reimbursement_cents, deduction_cents, net_cents, paid_at, approved_at, drivers(
+StatementReview.tsx:36:.select("status, result, warnings, documents(
+ratecon/RateConReview.tsx:59:.select("id,status,result,field_confidence,warnings,error,matched_customer_id,documents(
